@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VTU DAA Complete Answer Book</title>
+  <meta name="description" content="VTU Design and Analysis of Algorithms Complete Answer Book - 35 questions, 6 marks each.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Include icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+</head>
+<body>
+  <div class="background-effects">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <div class="container">
+    <header class="header">
+      <div class="header-content">
+        <h1 class="header-title">VTU DAA — Complete Answer Book</h1>
+        <p class="header-sub">35 questions · 6 marks each · All modules covered</p>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <i class="ti ti-sun icon-sun"></i>
+        <i class="ti ti-moon icon-moon"></i>
+      </button>
+    </header>
+
+    <main id="main-view">
+      <div class="tab-bar">
+        <button class="tab-btn active" data-mod="all">All (35)</button>
+        <button class="tab-btn" data-mod="1">Module 1</button>
+        <button class="tab-btn" data-mod="2">Module 2</button>
+        <button class="tab-btn" data-mod="3">Module 3</button>
+        <button class="tab-btn" data-mod="4">Module 4</button>
+        <button class="tab-btn" data-mod="5">Module 5</button>
+        <button class="tab-btn" data-mod="6">Complexity Theory</button>
+      </div>
+      
+      <div class="q-list" id="q-list">
+        <!-- Cards will be injected here via JS -->
+      </div>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
